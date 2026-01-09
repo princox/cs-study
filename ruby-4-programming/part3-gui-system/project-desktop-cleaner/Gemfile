@@ -1,0 +1,11 @@
+# frozen_string_literal: true
+
+source "https://rubygems.org"
+
+ruby "~> 4.0"
+
+# GUI
+gem "glimmer-dsl-libui"
+
+# 파일 시스템 (Ruby 기본 포함이지만 명시)
+# gem "fileutils"  # Ruby 표준 라이브러리
